@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-27T21:15:10.155Z",
+  "generatedAt": "2026-11-28T21:15:43.134Z",
   "urlCount": 1950,
   "report": {
-    "startedAt": "2026-11-27T21:15:10.155Z",
-    "finishedAt": "2026-11-27T21:15:15.693Z",
+    "startedAt": "2026-11-28T21:15:43.134Z",
+    "finishedAt": "2026-11-28T21:15:48.578Z",
     "totalAirtableRecords": 2875,
     "includedUrls": 1950,
     "constructionOpen": 171,
@@ -40,9 +40,9 @@
     "seoFlagChoicesMissingFromField": {},
     "seoFlagFieldPresent": true,
     "seoFlagFieldName": "SEO:Flag",
-    "addedUrls": 3,
+    "addedUrls": 0,
     "removedUrls": 0,
-    "previousUrlCount": 1947,
+    "previousUrlCount": 1950,
     "missingRequiredFields": [],
     "validationFailures": [],
     "published": false
