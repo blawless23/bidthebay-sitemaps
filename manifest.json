@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T22:15:04.578Z",
+  "generatedAt": "2026-12-19T22:15:53.136Z",
   "urlCount": 1970,
   "report": {
-    "startedAt": "2026-12-18T22:15:04.578Z",
-    "finishedAt": "2026-12-18T22:15:10.614Z",
+    "startedAt": "2026-12-19T22:15:53.136Z",
+    "finishedAt": "2026-12-19T22:15:58.860Z",
     "totalAirtableRecords": 2983,
     "includedUrls": 1970,
-    "constructionOpen": 142,
-    "constructionResults": 1528,
-    "professionalOpen": 42,
-    "professionalResults": 258,
+    "constructionOpen": 137,
+    "constructionResults": 1533,
+    "professionalOpen": 37,
+    "professionalResults": 263,
     "staticUrls": 9,
     "agencyUrls": 279,
     "agencyPagesLive": true,
@@ -20,9 +20,9 @@
       "unsupported_party_type": 6
     },
     "inclusionsByReason": {
-      "recently_closed": 733,
+      "recently_closed": 742,
       "award_results": 1011,
-      "open_solicitation": 178,
+      "open_solicitation": 169,
       "multi_category_provisional_construction": 48
     },
     "multiCategoryExceptions": 48,
@@ -33,17 +33,16 @@
     },
     "seoFlagCounts": {
       "No description at all": 152,
-      "Open but due date passed": 6,
       "Unroutable party type": 8,
       "Results posted but no winner": 2
     },
-    "seoFlagUpdatesQueued": 27,
+    "seoFlagUpdatesQueued": 6,
     "seoFlagChoicesMissingFromField": {},
     "seoFlagFieldPresent": true,
     "seoFlagFieldName": "SEO:Flag",
-    "addedUrls": 5,
+    "addedUrls": 0,
     "removedUrls": 0,
-    "previousUrlCount": 1965,
+    "previousUrlCount": 1970,
     "missingRequiredFields": [],
     "validationFailures": [],
     "published": false
