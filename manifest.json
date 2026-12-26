@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T22:17:09.516Z",
+  "generatedAt": "2026-12-26T22:16:23.379Z",
   "urlCount": 1957,
   "report": {
-    "startedAt": "2026-12-25T22:17:09.516Z",
-    "finishedAt": "2026-12-25T22:17:15.277Z",
+    "startedAt": "2026-12-26T22:16:23.379Z",
+    "finishedAt": "2026-12-26T22:16:29.258Z",
     "totalAirtableRecords": 3006,
     "includedUrls": 1957,
     "constructionOpen": 138,
@@ -20,8 +20,8 @@
       "unsupported_party_type": 6
     },
     "inclusionsByReason": {
-      "recently_closed": 721,
-      "award_results": 1018,
+      "recently_closed": 720,
+      "award_results": 1019,
       "open_solicitation": 171,
       "multi_category_provisional_construction": 47
     },
@@ -40,9 +40,9 @@
     "seoFlagChoicesMissingFromField": {},
     "seoFlagFieldPresent": true,
     "seoFlagFieldName": "SEO:Flag",
-    "addedUrls": 2,
-    "removedUrls": 1,
-    "previousUrlCount": 1956,
+    "addedUrls": 0,
+    "removedUrls": 0,
+    "previousUrlCount": 1957,
     "missingRequiredFields": [],
     "validationFailures": [],
     "published": false
